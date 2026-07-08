@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sunny Bites - Restaurant</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- header -->
+  <header class="header">
+    <div class="wrap">
+      <div class="logo">
+        <h1>Sunny Bites</h1>
+        <p class="tag">Good food, good mood</p>
+      </div>
+      <nav class="nav">
+        <a href="#dishes">Dishes</a>
+        <a href="#about">About</a>
+        <a href="#review">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- hero with full-page background -->
+  <section class="hero" id="home" aria-label="Hero section">
+    <div class="wrap hero-inner">
+      <h2 class="hero-title">Welcome to Sunny Bites</h2>
+      <p class="hero-sub">Simple, fresh, and made with love</p>
+      <div class="hero-buttons">
+        <a class="btn" href="#dishes">See Menu</a>
+        <a class="btn ghost" href="#contact">Reserve</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <!-- Popular Dishes -->
+    <section id="dishes" class="section">
+      <div class="wrap">
+        <h3>Popular Dishes</h3>
+        <p class="muted">Our customers love these</p>
+
+        <div class="grid cards">
+          <article class="card">
+            <img src="https://assets.epicurious.com/photos/642aebf9a2cf918d8b679f65/1:1/w_1920,c_limit/PastaPomodoro_RECIPE_033023_50036.jpg" alt="Pesto Pasta">
+            <div class="card-body">
+              <h4>Pasta al Pomodoro</h4>
+              <p class="price">₹349</p>
+              <p class="desc">Whole canned tomatoes (preferably San Marzano), garlic, olive oil, fresh basil.</p>
+              <div class="card-actions">
+                <button class="btn small">Order</button>
+                <button class="btn small ghost">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1543353071-087092ec393a?auto=format&fit=crop&w=800&q=60" alt="Woodfire Pizza">
+            <div class="card-body">
+              <h4>Woodfire Pizza</h4>
+              <p class="price">₹499</p>
+              <p class="desc">Thin crust, smoked mozzarella.</p>
+              <div class="card-actions">
+                <button class="btn small">Order</button>
+                <button class="btn small ghost">Details</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://assets.epicurious.com/photos/5d3770a318159f000876ad68/1:1/w_1920,c_limit/summer-smash-burger-recipe-BA-071119.jpg" alt="Quinoa Salad">
+            <div class="card-body">
+              <h4>Smash Burger Alfresco</h4>
+              <p class="price">₹299</p>
+              <p class="desc">Ground beef, burger buns, cheese, butter, burger sauce, pickles, onions.</p>
+              <div class="card-actions">
+                <button class="btn small">Order</button>
+                <button class="btn small ghost">Details</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="wrap about-inner">
+        <div class="about-text">
+          <h3>About Sunny Bites</h3>
+          <p>We started as a small kitchen with a big heart. We use seasonal produce and simple recipes.</p>
+          <ul>
+            <li>Local ingredients</li>
+            <li>Seasonal menu</li>
+            <li>Friendly staff</li>
+          </ul>
+        </div>
+        <div class="about-photo">
+          <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=60" alt="Restaurant interior">
+        </div>
+      </div>
+    </section>
+
+    <!-- review -->
+    <section id="review" class="section">
+      <div class="wrap">
+        <h3>Reviews</h3>
+        <div class="grid review">
+          <blockquote class="review">
+            <p>"Lovely food and warm staff."</p>
+            <cite>— Asha</cite>
+          </blockquote>
+          <blockquote class="review">
+            <p>"Great place for family dinners."</p>
+            <cite>— Vikram</cite>
+          </blockquote>
+          <blockquote class="review">
+            <p>"Fresh and tasty every time."</p>
+            <cite>— Meera</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="wrap contact-inner">
+        <div class="contact-info">
+          <h3>Contact</h3>
+          <p>Call or email to reserve a table.</p>
+          <address>
+            Sunny Bites<br>
+            12 Market Lane, Udupi<br>
+            Phone: +91 98765 43210<br>
+            Email: sunnybites@gmail.com
+          </address>
+        </div>
+
+        <form class="contact-form" action="#" method="post" aria-label="Contact form">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="Your message" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Sunny Bites. All rights reserved.</p>
+      <div class="social">
+        <a href="#">IG</a>
+        <a href="#">FB</a>
+        <a href="#">TW</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
